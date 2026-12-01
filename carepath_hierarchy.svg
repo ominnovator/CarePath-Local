@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="820" viewBox="0 0 1600 820">
+  <defs>
+    <marker id="arrow" markerWidth="12" markerHeight="12" refX="6" refY="6" orient="auto" markerUnits="strokeWidth">
+      <path d="M 1 1 L 11 6 L 1 11 z" fill="#334155"/>
+    </marker>
+    <style>
+      .root { fill: #e6e2ff; stroke: #6256a5; stroke-width: 3; }
+      .card { fill: #e8f6eb; stroke: #48815d; stroke-width: 2.5; }
+      .heading { font: 700 28px Arial, Helvetica, sans-serif; fill: #173c2b; text-anchor: middle; }
+      .body { font: 24px Arial, Helvetica, sans-serif; fill: #26352d; text-anchor: middle; }
+      .roottext { font: 700 32px Arial, Helvetica, sans-serif; fill: #26234a; text-anchor: middle; }
+      .connector { fill: none; stroke: #334155; stroke-width: 3; stroke-linecap: round; stroke-linejoin: round; }
+    </style>
+  </defs>
+  <rect width="1600" height="820" fill="#ffffff"/>
+
+  <!-- Root -->
+  <rect class="root" x="500" y="42" width="600" height="88" rx="18"/>
+  <text class="roottext" x="800" y="97">CarePath Local Application</text>
+
+  <!-- Shared hierarchy connector -->
+  <path class="connector" d="M800 130 V177 M275 177 H1325"/>
+  <path class="connector" d="M275 177 V218" marker-end="url(#arrow)"/>
+  <path class="connector" d="M625 177 V218" marker-end="url(#arrow)"/>
+  <path class="connector" d="M975 177 V218" marker-end="url(#arrow)"/>
+  <path class="connector" d="M1325 177 V218" marker-end="url(#arrow)"/>
+
+  <!-- Four equal-sized, aligned categories -->
+  <rect class="card" x="118" y="232" width="314" height="500" rx="18"/>
+  <rect class="card" x="468" y="232" width="314" height="500" rx="18"/>
+  <rect class="card" x="818" y="232" width="314" height="500" rx="18"/>
+  <rect class="card" x="1168" y="232" width="314" height="500" rx="18"/>
+
+  <!-- User roles -->
+  <text class="heading" x="275" y="292">User Roles</text>
+  <text class="body" x="275" y="365">
+    <tspan x="275" dy="0">Patient</tspan>
+    <tspan x="275" dy="52">Clinician</tspan>
+    <tspan x="275" dy="52">Administrator</tspan>
+  </text>
+
+  <!-- Application functions -->
+  <text class="heading" x="625" y="282">
+    <tspan x="625" dy="0">Application</tspan>
+    <tspan x="625" dy="36">Functions</tspan>
+  </text>
+  <text class="body" x="625" y="374">
+    <tspan x="625" dy="0">Clinician directory</tspan>
+    <tspan x="625" dy="49">Appointment requests</tspan>
+    <tspan x="625" dy="49">Nearby place search</tspan>
+    <tspan x="625" dy="49">Document and</tspan>
+    <tspan x="625" dy="34">AI assistance</tspan>
+  </text>
+
+  <!-- Local components -->
+  <text class="heading" x="975" y="282">
+    <tspan x="975" dy="0">Local</tspan>
+    <tspan x="975" dy="36">Components</tspan>
+  </text>
+  <text class="body" x="975" y="390">
+    <tspan x="975" dy="0">Browser interface</tspan>
+    <tspan x="975" dy="54">Python standard-</tspan>
+    <tspan x="975" dy="34">library server</tspan>
+    <tspan x="975" dy="54">SQLite database</tspan>
+  </text>
+
+  <!-- Integrations -->
+  <text class="heading" x="1325" y="274">
+    <tspan x="1325" dy="0">Integrations and</tspan>
+    <tspan x="1325" dy="36">Platform Tools</tspan>
+  </text>
+  <text class="body" x="1325" y="362">
+    <tspan x="1325" dy="0">Mappls</tspan>
+    <tspan x="1325" dy="48">Leaflet and</tspan>
+    <tspan x="1325" dy="34">OpenStreetMap</tspan>
+    <tspan x="1325" dy="48">Google Maps</tspan>
+    <tspan x="1325" dy="34">directions</tspan>
+    <tspan x="1325" dy="48">Gemini</tspan>
+    <tspan x="1325" dy="48">Vision/PDFKit</tspan>
+    <tspan x="1325" dy="34">on supported macOS</tspan>
+  </text>
+</svg>

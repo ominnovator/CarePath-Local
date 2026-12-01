@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1800" height="1000" viewBox="0 0 1800 1000">
+<defs><marker id="arrow" markerWidth="12" markerHeight="12" refX="6" refY="6" orient="auto" markerUnits="strokeWidth"><path d="M1 1 L11 6 L1 11 Z" fill="#334155"/></marker><style>.title{font:700 38px Arial,Helvetica,sans-serif;fill:#172554;text-anchor:middle}.subtitle{font:22px Arial,Helvetica,sans-serif;fill:#475569;text-anchor:middle}.roottext{font:700 32px Arial,Helvetica,sans-serif;fill:#fff;text-anchor:middle}.head{font:700 28px Arial,Helvetica,sans-serif;fill:#172554;text-anchor:middle}.role{font:700 24px Arial,Helvetica,sans-serif;fill:#263449}.body{font:22px Arial,Helvetica,sans-serif;fill:#334155}.note{font:italic 20px Arial,Helvetica,sans-serif;fill:#475569;text-anchor:middle}</style></defs>
+<rect width="1800" height="1000" fill="#ffffff"/>
+<text x="900" y="58" class="" style="font:700 38px Arial,Helvetica,sans-serif;fill:#172554;text-anchor:middle">CAREPATH PROJECT HIERARCHY</text>
+<text x="900" y="96" class="" style="font:400 22px Arial,Helvetica,sans-serif;fill:#475569;text-anchor:middle">Users, application functions, and technology layers</text>
+<rect x="570" y="130" width="660" height="90" rx="18" fill="#3446a8" stroke="#263889" stroke-width="3"/>
+<text x="900" y="187" class="" style="font:700 32px Arial,Helvetica,sans-serif;fill:#ffffff;text-anchor:middle">CarePath Local Application</text>
+<path d="M 900 220 L 900 286" fill="none" stroke="#334155" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 325 286 L 1475 286" fill="none" stroke="#334155" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M 325 286 L 325 344" fill="none" stroke="#334155" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M 900 286 L 900 344" fill="none" stroke="#334155" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<path d="M 1475 286 L 1475 344" fill="none" stroke="#334155" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+<rect x="75" y="350" width="500" height="450" rx="20" fill="#f4f0ff" stroke="#7960b5" stroke-width="2.5"/>
+<rect x="75" y="350" width="500" height="76" rx="20" fill="#e8e0fa" stroke="#7960b5" stroke-width="2.5"/>
+<rect x="77" y="408" width="496" height="17" fill="#e8e0fa"/>
+<rect x="650" y="350" width="500" height="450" rx="20" fill="#eff6ff" stroke="#4a79b8" stroke-width="2.5"/>
+<rect x="650" y="350" width="500" height="76" rx="20" fill="#dcecff" stroke="#4a79b8" stroke-width="2.5"/>
+<rect x="652" y="408" width="496" height="17" fill="#dcecff"/>
+<rect x="1225" y="350" width="500" height="450" rx="20" fill="#eff8f1" stroke="#4f8a62" stroke-width="2.5"/>
+<rect x="1225" y="350" width="500" height="76" rx="20" fill="#dff1e3" stroke="#4f8a62" stroke-width="2.5"/>
+<rect x="1227" y="408" width="496" height="17" fill="#dff1e3"/>
+<text x="325" y="399" class="" style="font:700 28px Arial,Helvetica,sans-serif;fill:#352b5d;text-anchor:middle">User Roles</text>
+<text x="900" y="399" class="" style="font:700 28px Arial,Helvetica,sans-serif;fill:#244b78;text-anchor:middle">Application Functions</text>
+<text x="1475" y="399" class="" style="font:700 28px Arial,Helvetica,sans-serif;fill:#2d6240;text-anchor:middle">Technology Layers</text>
+<rect x="105" y="454" width="440" height="68" rx="12" fill="#ffffff" stroke="#d5cbe9" stroke-width="1.5"/>
+<text x="128" y="482" class="" style="font:700 24px Arial,Helvetica,sans-serif;fill:#352b5d;text-anchor:start">Patient</text>
+<text x="128" y="508" class="" style="font:400 17px Arial,Helvetica,sans-serif;fill:#475569;text-anchor:start">Search care, request appointments, manage documents</text>
+<rect x="105" y="545" width="440" height="68" rx="12" fill="#ffffff" stroke="#d5cbe9" stroke-width="1.5"/>
+<text x="128" y="573" class="" style="font:700 24px Arial,Helvetica,sans-serif;fill:#352b5d;text-anchor:start">Clinician</text>
+<text x="128" y="599" class="" style="font:400 17px Arial,Helvetica,sans-serif;fill:#475569;text-anchor:start">Maintain profile, review appointment requests</text>
+<rect x="105" y="636" width="440" height="68" rx="12" fill="#ffffff" stroke="#d5cbe9" stroke-width="1.5"/>
+<text x="128" y="664" class="" style="font:700 24px Arial,Helvetica,sans-serif;fill:#352b5d;text-anchor:start">Administrator</text>
+<text x="128" y="690" class="" style="font:400 17px Arial,Helvetica,sans-serif;fill:#475569;text-anchor:start">Approve clinicians, oversee platform requests</text>
+<rect x="680" y="444" width="42" height="42" rx="21" fill="#dcecff" stroke="#83a9d2" stroke-width="1.5"/>
+<text x="701" y="473" class="" style="font:700 21px Arial,Helvetica,sans-serif;fill:#244b78;text-anchor:middle">1</text>
+<text x="738" y="466" class="" style="font:700 21px Arial,Helvetica,sans-serif;fill:#244b78;text-anchor:start">Clinician discovery</text>
+<text x="738" y="493" class="" style="font:400 17px Arial,Helvetica,sans-serif;fill:#475569;text-anchor:start">Internal directory and nearby place search</text>
+<rect x="680" y="522" width="42" height="42" rx="21" fill="#dcecff" stroke="#83a9d2" stroke-width="1.5"/>
+<text x="701" y="551" class="" style="font:700 21px Arial,Helvetica,sans-serif;fill:#244b78;text-anchor:middle">2</text>
+<text x="738" y="544" class="" style="font:700 21px Arial,Helvetica,sans-serif;fill:#244b78;text-anchor:start">Appointment coordination</text>
+<text x="738" y="571" class="" style="font:400 17px Arial,Helvetica,sans-serif;fill:#475569;text-anchor:start">Request, cancel, and update appointment status</text>
+<rect x="680" y="600" width="42" height="42" rx="21" fill="#dcecff" stroke="#83a9d2" stroke-width="1.5"/>
+<text x="701" y="629" class="" style="font:700 21px Arial,Helvetica,sans-serif;fill:#244b78;text-anchor:middle">3</text>
+<text x="738" y="622" class="" style="font:700 21px Arial,Helvetica,sans-serif;fill:#244b78;text-anchor:start">Document assistance</text>
+<text x="738" y="649" class="" style="font:400 17px Arial,Helvetica,sans-serif;fill:#475569;text-anchor:start">Extract text from supported local files</text>
+<rect x="680" y="678" width="42" height="42" rx="21" fill="#dcecff" stroke="#83a9d2" stroke-width="1.5"/>
+<text x="701" y="707" class="" style="font:700 21px Arial,Helvetica,sans-serif;fill:#244b78;text-anchor:middle">4</text>
+<text x="738" y="700" class="" style="font:700 21px Arial,Helvetica,sans-serif;fill:#244b78;text-anchor:start">Optional AI assistance</text>
+<text x="738" y="727" class="" style="font:400 17px Arial,Helvetica,sans-serif;fill:#475569;text-anchor:start">Gemini summaries and explanations after consent</text>
+<text x="1260" y="455" class="" style="font:700 18px Arial,Helvetica,sans-serif;fill:#2d6240;text-anchor:start">LOCAL APPLICATION</text>
+<text x="1260" y="486" class="" style="font:400 18px Arial,Helvetica,sans-serif;fill:#475569;text-anchor:start">Browser UI: HTML / CSS / JavaScript</text>
+<text x="1260" y="516" class="" style="font:400 18px Arial,Helvetica,sans-serif;fill:#475569;text-anchor:start">Python standard-library HTTP server</text>
+<text x="1260" y="546" class="" style="font:400 18px Arial,Helvetica,sans-serif;fill:#475569;text-anchor:start">SQLite local database</text>
+<text x="1260" y="586" class="" style="font:700 18px Arial,Helvetica,sans-serif;fill:#2d6240;text-anchor:start">MAPS INTEGRATION</text>
+<text x="1260" y="617" class="" style="font:400 18px Arial,Helvetica,sans-serif;fill:#475569;text-anchor:start">Mappls Nearby API</text>
+<text x="1260" y="647" class="" style="font:400 18px Arial,Helvetica,sans-serif;fill:#475569;text-anchor:start">Leaflet / OpenStreetMap tiles</text>
+<text x="1260" y="677" class="" style="font:400 18px Arial,Helvetica,sans-serif;fill:#475569;text-anchor:start">Google Maps directions</text>
+<text x="1260" y="717" class="" style="font:700 18px Arial,Helvetica,sans-serif;fill:#2d6240;text-anchor:start">AI AND DOCUMENT TOOLS</text>
+<text x="1260" y="746" class="" style="font:400 18px Arial,Helvetica,sans-serif;fill:#475569;text-anchor:start">Gemini only after user consent</text>
+<text x="1260" y="775" class="" style="font:400 18px Arial,Helvetica,sans-serif;fill:#475569;text-anchor:start">Vision / PDFKit on supported macOS</text>
+<path d="M 75 817 L 1725 817" fill="none" stroke="#d8dee8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="900" y="862" class="" style="font:400 20px Arial,Helvetica,sans-serif;fill:#475569;text-anchor:middle">CarePath coordinates local workflows and selected external services; it is not a clinical decision system.</text>
+<rect x="470" y="902" width="22" height="22" rx="6" fill="#f4f0ff" stroke="#7960b5" stroke-width="1.5"/>
+<text x="505" y="920" class="" style="font:400 18px Arial,Helvetica,sans-serif;fill:#475569;text-anchor:start">User roles</text>
+<rect x="840" y="902" width="22" height="22" rx="6" fill="#dcecff" stroke="#4a79b8" stroke-width="1.5"/>
+<text x="875" y="920" class="" style="font:400 18px Arial,Helvetica,sans-serif;fill:#475569;text-anchor:start">Application functions</text>
+<rect x="1270" y="902" width="22" height="22" rx="6" fill="#dff1e3" stroke="#4f8a62" stroke-width="1.5"/>
+<text x="1305" y="920" class="" style="font:400 18px Arial,Helvetica,sans-serif;fill:#475569;text-anchor:start">Technology stack</text>
+</svg>
